@@ -103,24 +103,22 @@ test('650B gravel preset matches the 650B x 47 reference', () => {
   near(Geo.solve(preset.inputs).tireOuterDiameter, 678, 1e-9);
 });
 
-test('RD01 56 and 58 use the Tarmac SL6 fork length and remain consistent with the table', () => {
+test('RD01 56 and 58 built-in templates reproduce the geometry table', () => {
   const rows = {
-    'rd01-56': { label: 'RD01 56', reach: 396.665, stack: 560.6893, ett: 562.75, wheelbase: 986.1961, str: 1.4135 },
-    'rd01-58': { label: 'RD01 58', reach: 403.3268, stack: 586.6434, ett: 577.10, wheelbase: 1000.3001, str: 1.4545 }
+    'rd01-56': { label: 'RD01 56', reach: 395, stack: 565, ett: 562, wheelbase: 986, str: 1.43 },
+    'rd01-58': { label: 'RD01 58', reach: 402, stack: 591, ett: 577, wheelbase: 1000, str: 1.47 }
   };
   for (const id of Object.keys(rows)) {
     const expected = rows[id];
     const preset = Geo.PRESETS.filter(p => p.id === id)[0];
     assert.ok(preset, id + ' exists');
     assert.equal(preset.label, expected.label);
-    assert.equal(preset.inputs.forkLength, 363, id + ' uses SL6 A2C fork length');
-    assert.equal(preset.inputs.forkOffset, 44, id + ' uses SL6 rake');
     const g = Geo.solve(preset.inputs);
-    near(g.reach, expected.reach, 0.001, id + ' reach');
-    near(g.stack, expected.stack, 0.001, id + ' stack');
-    near(g.effectiveTopTube, expected.ett, 0.01, id + ' effective top tube');
-    near(g.wheelbase, expected.wheelbase, 0.001, id + ' wheelbase');
-    near(g.stack / g.reach, expected.str, 0.001, id + ' stack/reach ratio');
+    near(g.reach, expected.reach, 0.6, id + ' reach');
+    near(g.stack, expected.stack, 0.1, id + ' stack');
+    near(g.effectiveTopTube, expected.ett, 1, id + ' effective top tube');
+    near(g.wheelbase, expected.wheelbase, 0.4, id + ' wheelbase');
+    near(g.stack / g.reach, expected.str, 0.005, id + ' stack/reach ratio');
   }
 });
 
