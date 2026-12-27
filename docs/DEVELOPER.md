@@ -194,7 +194,11 @@ back into reach / stack / wheelbase.
   Classic road (56), 650B gravel (47 mm), RD01 56, RD01 58. They live in the
   same Template picker as user templates but are read-only; editing switches the
   bike to "Custom". RD01 entries come from the geometry table: tire width is
-  assumed 30 mm; A2C is derived from the tabulated Reach/Stack and head angle.
+  assumed 30 mm; fork A2C is **363 mm** with 44 mm rake, matching the published
+  Specialized Tarmac SL6 fork length for sizes 56 and 58. With that fork the
+  computed reach/stack are 396.7/560.7 (56) and 403.3/586.6 (58), because the
+  other RD01 head-end numbers (head tube 158/185, HTA 74, front center 587/601)
+  differ from the SL6. Effective top tube and wheelbase still match the table.
 - **Deep links** — `?preset=crux`, `?compare=crux,classic`, `?param=stack`,
   `?param=spacerHeight`, `?view=params|compare`, `?align=ground|stem` (handy for
   sharing a view and for visual QA).
