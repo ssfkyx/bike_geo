@@ -225,6 +225,12 @@ Crankset（牙盘）：
   · CruX Expert '25 (49)
   · Classic road (56)
   · 650B gravel (47 mm)     ← 用于验证 650B × 47 = OD 678
+  · RD01 56                ← RD01 56 码（图片 L 列）
+  · RD01 58                ← RD01 58 码（图片 XL 列）
+
+RD01 56/58 的胎宽表里未列出，这里取 30 mm；表中没有 Fork length A2C，
+按表内 Reach、Stack、头管角度/长度、Rake 反推为 367.5 mm，使计算的
+Reach / Stack / 有效上管 / 轮距复现表格数值。
 
 内置模板只是把一组参数填入当前选中的车，之后仍然可以随意修改；
 修改后可另存为 My templates，不会覆盖内置模板。

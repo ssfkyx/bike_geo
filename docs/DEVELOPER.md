@@ -191,8 +191,10 @@ back into reach / stack / wheelbase.
   on every bike; filling values adds them to templates, the compare table and
   the drawing. They never change frame geometry.
 - **Built-in templates** — Tarmac SL7 Comp '23 (49), CruX Expert '25 (49),
-  Classic road (56), 650B gravel (47 mm). They live in the same Template picker
-  as user templates but are read-only; editing switches the bike to "Custom".
+  Classic road (56), 650B gravel (47 mm), RD01 56, RD01 58. They live in the
+  same Template picker as user templates but are read-only; editing switches the
+  bike to "Custom". RD01 entries come from the geometry table: tire width is
+  assumed 30 mm; A2C is derived from the tabulated Reach/Stack and head angle.
 - **Deep links** — `?preset=crux`, `?compare=crux,classic`, `?param=stack`,
   `?param=spacerHeight`, `?view=params|compare`, `?align=ground|stem` (handy for
   sharing a view and for visual QA).

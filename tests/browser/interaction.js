@@ -130,7 +130,7 @@ async function main() {
   check('initial template', initial.templateValue, 'builtin:tarmac');
   check('template control is labelled Template', initial.templateLabel, 'Template');
   check('one picker holds built-ins and user templates', initial.templateOptions,
-    ['custom', 'builtin:tarmac', 'builtin:crux', 'builtin:classic', 'builtin:gravel650']);
+    ['custom', 'builtin:tarmac', 'builtin:crux', 'builtin:classic', 'builtin:gravel650', 'builtin:rd01-56', 'builtin:rd01-58']);
   check('template picker groups', initial.templateGroups, ['Built-in templates', 'My templates']);
   check('built-in template cannot be deleted', initial.templateDeleteDisabled, true);
   check('old preset selector is gone', initial.hasPresetSelect, false);
@@ -354,7 +354,7 @@ async function main() {
       finalOptions: finalOptions
     };
   })()`);
-  const BASE_TEMPLATES = ['custom', 'builtin:tarmac', 'builtin:crux', 'builtin:classic', 'builtin:gravel650'];
+  const BASE_TEMPLATES = ['custom', 'builtin:tarmac', 'builtin:crux', 'builtin:classic', 'builtin:gravel650', 'builtin:rd01-56', 'builtin:rd01-58'];
   check('save template adds it under My templates', templates.saved.options, BASE_TEMPLATES.concat(['user:Test Template']));
   check('save template selects the new user template', templates.saved.value, 'user:Test Template');
   check('delete is enabled after saving', templates.saved.deleteDisabled, false);

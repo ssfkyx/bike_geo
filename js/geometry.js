@@ -88,6 +88,24 @@
         seatTubeLength: 500, seatTubeAngle: 73.5, headTubeAngle: 71.5,
         headTubeLength: 130, frontCenter: 599.8, forkOffset: 45.9, forkLength: 412.7
       }
+    },
+    {
+      id: 'rd01-56',
+      label: 'RD01 56',
+      inputs: {
+        bsd: 622, tireWidth: 30, chainstay: 410, bbDrop: 72,
+        seatTubeLength: 540, seatTubeAngle: 73.5, headTubeAngle: 74,
+        headTubeLength: 158, frontCenter: 587, forkOffset: 44, forkLength: 367.5
+      }
+    },
+    {
+      id: 'rd01-58',
+      label: 'RD01 58',
+      inputs: {
+        bsd: 622, tireWidth: 30, chainstay: 410, bbDrop: 72,
+        seatTubeLength: 560, seatTubeAngle: 73.5, headTubeAngle: 74,
+        headTubeLength: 185, frontCenter: 601, forkOffset: 44, forkLength: 367.5
+      }
     }
   ];
 
